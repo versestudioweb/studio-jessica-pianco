@@ -201,6 +201,7 @@ dd{font-weight:600;font-variant-numeric:tabular-nums}
   .topo{display:block;padding-block:14px 0}
   .topo nav{justify-content:space-between;gap:8px;margin-top:8px;border-block:1px solid rgb(33 26 28/.25)}
   .topo nav a{font-size:clamp(13.5px,4vw,15px);white-space:nowrap}
+  .topo nav a[href="#studio"]{display:none}
   .hero-corpo{display:block}
   .hero-texto{padding:26px 0 32px}
   h1{font-size:clamp(56px,18.5vw,120px)}
