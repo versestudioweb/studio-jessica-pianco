@@ -6,7 +6,7 @@ Para ver: abra o `index.html` no navegador (sem instalação).
 
 - `index.html`: conteúdo da página
 - `css/styles.css`: visual (cores e fontes nas variáveis do topo)
-- `js/main.js`: olho animado, escolha da técnica (muda o botão e a mensagem), setas da galeria, barra fixa do celular e mapa (Google Maps no site; desenho com alfinete quando a página abre dentro do Claude, que bloqueia mapas de fora)
+- `js/main.js`: olho animado, escolha da técnica (muda o botão e a mensagem), setas da galeria, barra fixa do celular e mapa (Google Maps, com um desenho de reserva quando o mapa externo é bloqueado)
 - `imagens/`: fotos em JPG
 
 ## Direção visual
